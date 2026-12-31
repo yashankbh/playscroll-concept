@@ -1,2 +1,5 @@
-# playscroll-concept
-PlayScroll concept page and early-stage deck
+# PlayScroll concept
+
+Concept-stage game discovery platform by Yashank Bhola. No prototype, customers, revenue or funding.
+
+Prepared December 30, 2026.
